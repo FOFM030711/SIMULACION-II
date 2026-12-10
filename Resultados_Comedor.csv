@@ -1,0 +1,14 @@
+Indicador;Resultado;Unidad,
+Modelo de referencia;M/M/2;-,
+Proceso de llegadas;Poisson;-,
+Tiempo entre llegadas;Exponencial;-,
+Tiempo de servicio;Exponencial;-,
+Servidores;2;empleados,
+Duracion;480;minutos,
+Lq;0,9106;estudiantes
+L;2,6596;estudiantes
+Wq;0,8950;minutos
+W;2,6019;minutos
+Utilizacion;71,1155;porcentaje
+Estudiantes ingresados;24;estudiantes,
+Estudiantes atendidos;24;estudiantes,
